@@ -1,0 +1,1 @@
+This page describes how Django was set up, what has been done, and what needs to be done.
