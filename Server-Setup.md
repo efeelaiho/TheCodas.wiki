@@ -14,6 +14,6 @@ Then on the virtual machine, someone with ssh access must navigate to the ./.ssh
 
     ssh thecodas@166.78.136.48
 
-It may be helpful to add an alias to your linux machine to make this easier:  
+It may be helpful to add an alias to your linux machine in ~/.bashrc to make this easier:  
 
     alias sshh="ssh thecodas@166.78.136.48"
