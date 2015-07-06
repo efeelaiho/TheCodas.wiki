@@ -2,6 +2,9 @@ This page describes how the server was set up.
 
 Initially, we followed the setup guide provided by the Rackspace representative.  We ran the secure.sh script to secure our server (DESCRIBE WHAT CHANGES WERE MADE FROM THE DEFAULT SETUP). 
 
+### # Pointing DNS
+Currently, the Namecheap DNS servers are being used to point the domain name volumemax.me to the Rackspace IP 166.78.136.48.  The point of contact for changing this setting is Mark Laver (mark.laver@utexas.edu).
+
 ### # SSH Access
 SSH access is only possible using RSA public/private key encryption.  To add a new key to the file for SSH access, follow these steps:
 
