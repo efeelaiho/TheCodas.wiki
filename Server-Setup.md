@@ -12,7 +12,7 @@
 * Vendor ID:             GenuineIntel
 * CPU MHz:               2500.000
 
-
+### # Settings
 Initially, we followed the setup guide provided by the Rackspace representative.  We ran the secure.sh script to secure our server (DESCRIBE WHAT CHANGES WERE MADE FROM THE DEFAULT SETUP). 
 
 ### # Pointing DNS
