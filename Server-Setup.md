@@ -1,16 +1,16 @@
 ### # Server Information
-Domain: volumemax.me
-IP: 166.78.136.48
-NS: dns1.registrar-servers.com
-    dns2.registrar-servers.com
-Architecture:          x86_64
-CPU op-mode(s):        32-bit, 64-bit
-Byte Order:            Little Endian
-CPU(s):                8
-Thread(s) per core:    2
-Core(s) per socket:    4
-Vendor ID:             GenuineIntel
-CPU MHz:               2500.000
+* Domain: volumemax.me
+* IP: 166.78.136.48
+* NS: dns1.registrar-servers.com
+*     dns2.registrar-servers.com
+* Architecture:          x86_64
+* CPU op-mode(s):        32-bit, 64-bit
+* Byte Order:            Little Endian
+* CPU(s):                8
+* Thread(s) per core:    2
+* Core(s) per socket:    4
+* Vendor ID:             GenuineIntel
+* CPU MHz:               2500.000
 
 
 Initially, we followed the setup guide provided by the Rackspace representative.  We ran the secure.sh script to secure our server (DESCRIBE WHAT CHANGES WERE MADE FROM THE DEFAULT SETUP). 
