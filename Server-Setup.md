@@ -2,7 +2,7 @@ This page describes how the server was set up.
 
 Initially, we followed the setup guide provided by the Rackspace representative.  We ran the secure.sh script to secure our server (DESCRIBE WHAT CHANGES WERE MADE FROM THE DEFAULT SETUP). 
 
-# SSH Access
+### # SSH Access
 SSH access is only possible using RSA public/private key encryption.  To add a new key to the file for SSH access, follow these steps:
 
 First, go to your .ssh directory.  Next you want to generate the key pair, which you can do with the ssh-keygen command.  It will create the id_rsa and id_rsa.pub files, which contain your private and public keys, respectively.  The email is not important, nor do I recommend putting a passphrase on the file.  After that you need to read the id_rsa.pub file and pass the contents to someone who is logged into your virtual machine.  They will paste your key into the next blank line of ~/.ssh/authorized_keys .  Finally you can log in using ssh to your IP server's IP address.
