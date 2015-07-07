@@ -27,5 +27,5 @@ We have the following models:
 The following modules are installed:
 djangon 1.8.2
 python 3.4
-
-"python" is aliased to run python3
+Apache/2.4.7 (Ubuntu)
+mod_wsgi
