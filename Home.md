@@ -2,23 +2,23 @@ Welcome to the wiki!
 
 # # TheCodas
 
-### # Efosa "Efe" Elaiho
+### Efosa "Efe" Elaiho
 github: efeelaiho
 Full-Stack Development & UX/UI
 
-### # Johnny Chang 
+### Johnny Chang 
 github: greenday3470
 Front-End Development & UX/UI 
 
-### # Justin Winata 
+### Justin Winata 
 github: justwinata 
 API / Back-End Development 
 
-### # Raymond Ton 
+### Raymond Ton 
 github: rtx129 
 Back-End Development
 
-### # Mark Laver  
+### Mark Laver  
 github: marklaver
 API / Back-End Development/ Server 
 
