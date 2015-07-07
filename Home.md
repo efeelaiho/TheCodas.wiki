@@ -1,15 +1,29 @@
 Welcome to the wiki!
 
-### # Title
-Our team, TheCodas, comprises the following members:  
-Efosa "Efe" Elaiho  
-Johnny Chang  
-Justin Winata  
-Raymond Ton  
-Mark Laver  
+# # TheCodas
+
+### # Efosa "Efe" Elaiho
+github: efeelaiho
+Full-Stack Development & UX/UI
+
+### # Johnny Chang 
+github: greenday3470
+Front-End Development & UX/UI 
+
+### # Justin Winata 
+github: justwinata 
+API / Back-End Development 
+
+### # Raymond Ton 
+github: rtx129 
+Back-End Development
+
+### # Mark Laver  
+github: marklaver
+API / Back-End Development/ Server 
 
 ### # Introduction
-The goal of this site is to provide an easy-to-use online database of musicians and their music from 2012 - 2015.  
+The goal of this site is to provide an easy-to-use online searchable database of musicians and albums.
 
 ### # Design
 
