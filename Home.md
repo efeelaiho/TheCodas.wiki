@@ -1,4 +1,16 @@
-Welcome to the TheCodas wiki!
+Welcome to the wiki!
+
+### # Title
+Our team, TheCodas, comprises the following members:
+Efosa "Efe" Elaiho  
+Johnny Chang  
+Justin Winata  
+Raymond Ton  
+Mark Laver  
+
+### # Introduction
+
+
 
 This site was created using Django to generate the html.
 
