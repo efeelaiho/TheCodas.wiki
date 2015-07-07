@@ -1,7 +1,7 @@
 Welcome to the wiki!
 
 ### # Title
-Our team, TheCodas, comprises the following members:
+Our team, TheCodas, comprises the following members:  
 Efosa "Efe" Elaiho  
 Johnny Chang  
 Justin Winata  
@@ -9,8 +9,9 @@ Raymond Ton
 Mark Laver  
 
 ### # Introduction
+The goal of this site is to provide an easy-to-use online database of musicians and their music from 2012 - 2015.  
 
-
+### # Design
 
 This site was created using Django to generate the html.
 
