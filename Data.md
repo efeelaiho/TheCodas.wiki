@@ -12,6 +12,8 @@ The data was extracted from Spotify.com using their API (spotipy).  It was store
          "albums": ["XSCAPE", "Michael", "Invincible", "BLOOD ON THE DANCE FLOOR/ HIStory In The Mix"],
          "img": "https://i.scdn.co/image/738650ce127e119788a7bca020fbd054b5aa57b5"}}
 
+This is stored in /home/thecodas/TheCodas/vmax_src/artistcache.json
+
 ### # Accessing the data
 The data needs to be accessed somehow
 
