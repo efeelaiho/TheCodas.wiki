@@ -14,7 +14,7 @@
 
 ### # Launching Site
 From the /home/thecodas/TheCodas/vmax_src directory, run this command (aliased runserv):  
-     sudo python3 manage.py runserver 166.78.136.48:8000  
+`     sudo python3 manage.py runserver 166.78.136.48:8000  `
 The site can be loaded from 166.78.136.48:8000 or volumemax.me:8000 after this.
 
 ### # Settings
