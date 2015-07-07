@@ -10,3 +10,9 @@ We have the following models:
 * Artists
 * Albums
 * Top Songs
+
+The following modules are installed:
+djangon 1.8.2
+python 3.4
+
+"python" is aliased to run python3
