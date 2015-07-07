@@ -15,6 +15,6 @@ The data was extracted from Spotify.com using their API (spotipy).  It was store
 This is stored in /home/thecodas/TheCodas/vmax_src/artistcache.json
 
 ### # Accessing the data
-The data needs to be accessed somehow
+The data is exposed using the apiary API volumemin.  It can be accessed at volumemin.volumemax.me:8000
 
     CODE EXAMPLE
