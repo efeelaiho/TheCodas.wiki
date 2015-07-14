@@ -6,7 +6,7 @@ Welcome to the wiki!
 github: efeelaiho  
 Full-Stack Development & UX/UI
 
-### Johnny Chang 
+### Chih Chi Chang (Johnny) 
 github: greenday3470  
 Front-End Development & UX/UI 
 
