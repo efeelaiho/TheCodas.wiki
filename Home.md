@@ -4,7 +4,7 @@ Welcome to the wiki!
 
 ### Efosa "Efe" Elaiho
 github: efeelaiho  
-Full-Stack Development & UX/UI
+Front-End/Back-End Development & UX/UI
 
 ### Chih Chi Chang (Johnny) 
 github: greenday3470  
