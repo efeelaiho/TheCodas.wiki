@@ -7,7 +7,7 @@ github: efeelaiho
 Front-End/Back-End Development & UX/UI
 
 ### Chih Chi Chang (Johnny) 
-github: greenday3470  
+github: johnnychang6  
 Front-End Development & UX/UI 
 
 ### Justin Winata 
